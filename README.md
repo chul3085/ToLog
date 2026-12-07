@@ -57,6 +57,15 @@ Grok integration is planned, not yet represented as a completed feature.
 - [ ] Publish product screenshots and a short demonstration.
 - [ ] Prepare for wider user testing.
 
+## Project documentation
+
+- [Official project website](https://chul3085.github.io/ToLog/)
+- [Technical architecture](docs/ARCHITECTURE.md) — system overview and AI provider routing
+- [Development evidence](docs/DEVELOPMENT.md) — dated automated test, build and live AI verification results
+- [Product and AI roadmap](docs/ROADMAP.md) — planned improvements and Grok evaluation
+
+The technical documents summarize internal development records and distinguish recorded results from future work. Private application source code and sensitive infrastructure details remain unpublished.
+
 ## About this repository
 
 This is the public product showcase for ToLog. The application source code and private development infrastructure are maintained separately. This repository does not currently distribute the application source code or grant an open-source license.
