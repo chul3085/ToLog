@@ -66,6 +66,10 @@ Grok integration is planned, not yet represented as a completed feature.
 
 The technical documents summarize internal development records and distinguish recorded results from future work. Private application source code and sensitive infrastructure details remain unpublished.
 
+## Public AI planner example
+
+Explore the [standalone AI planner example](examples/ai-planner/README.md): a provider interface, fallback routing, validated task proposals, explicit confirmation, offline fixtures, and an optional experimental Grok API adapter. The example is newly written showcase code, separate from the private application. Grok integration in the production app remains planned.
+
 ## About this repository
 
 This is the public product showcase for ToLog. The application source code and private development infrastructure are maintained separately. This repository does not currently distribute the application source code or grant an open-source license.
